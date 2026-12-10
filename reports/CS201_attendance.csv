@@ -1,0 +1,7 @@
+Course Code,Course Title,Student ID,Roll Number,Student Name,Department,Present,Late,Absent,Excused,Effective Sessions,Attendance %,Required %,Status,Classes Needed,Safe Miss Buffer
+CS201,Object Oriented Programming in C++,STU01,24CS001,Aarav Mehta,CSE,8,0,0,0,8,100.0,75.0,ELIGIBLE,0,2
+CS201,Object Oriented Programming in C++,STU02,24CS002,Diya Nair,CSE,7,0,0,1,7,100.0,75.0,ELIGIBLE,0,2
+CS201,Object Oriented Programming in C++,STU03,24CS003,Rohan Kulkarni,CSE,6,0,2,0,8,75.0,75.0,WARNING,0,0
+CS201,Object Oriented Programming in C++,STU04,24CS004,Sneha Iyer,CSE,6,1,1,0,8,81.2,75.0,ELIGIBLE,0,0
+CS201,Object Oriented Programming in C++,STU05,24CS005,Kabir Malhotra,IT,4,0,4,0,8,50.0,75.0,SHORTAGE,8,0
+CS201,Object Oriented Programming in C++,STU06,24CS006,Priya Deshmukh,ECE,5,0,3,0,8,62.5,75.0,SHORTAGE,4,0

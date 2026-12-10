@@ -1,0 +1,4 @@
+course_code,title,credits,instructor_id,policy_code
+CS201,Object Oriented Programming in C++,4,INST01,STANDARD_75
+CS201L,OOP Systems Laboratory,2,INST01,STRICT_LAB_85
+CS204,Data Structures and Algorithms,4,INST02,STANDARD_75

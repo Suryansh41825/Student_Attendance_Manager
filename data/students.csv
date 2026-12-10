@@ -1,0 +1,7 @@
+id,roll_number,name,email,department,semester
+STU01,24CS001,Aarav Mehta,aarav.mehta@univ.edu,CSE,3
+STU02,24CS002,Diya Nair,diya.nair@univ.edu,CSE,3
+STU03,24CS003,Rohan Kulkarni,rohan.kulkarni@univ.edu,CSE,3
+STU04,24CS004,Sneha Iyer,sneha.iyer@univ.edu,CSE,3
+STU05,24CS005,Kabir Malhotra,kabir.malhotra@univ.edu,IT,3
+STU06,24CS006,Priya Deshmukh,priya.deshmukh@univ.edu,ECE,3

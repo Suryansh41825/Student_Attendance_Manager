@@ -1,0 +1,11 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+attendance_manager
+test_attendance
+build/
+
+# Temporary test directories
+data_test_tmp/
